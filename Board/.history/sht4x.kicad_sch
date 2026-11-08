@@ -1026,6 +1026,12 @@
 					(unit 1)
 				)
 			)
+			(project "sht4x"
+				(path "/998105c4-0cd7-4428-94fd-d74904b933b1"
+					(reference "R1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -1108,6 +1114,12 @@
 					(unit 1)
 				)
 			)
+			(project "sht4x"
+				(path "/998105c4-0cd7-4428-94fd-d74904b933b1"
+					(reference "R2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -1182,6 +1194,12 @@
 		(instances
 			(project "Board"
 				(path "/0fa69246-f33e-4e1d-8e3b-5a1ede682af7/a56a8530-2bae-4777-b370-cc69f4a3e5a3"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+			(project "sht4x"
+				(path "/998105c4-0cd7-4428-94fd-d74904b933b1"
 					(reference "#PWR01")
 					(unit 1)
 				)
@@ -1264,6 +1282,12 @@
 		(instances
 			(project "Board"
 				(path "/0fa69246-f33e-4e1d-8e3b-5a1ede682af7/a56a8530-2bae-4777-b370-cc69f4a3e5a3"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+			(project "sht4x"
+				(path "/998105c4-0cd7-4428-94fd-d74904b933b1"
 					(reference "C1")
 					(unit 1)
 				)
@@ -1358,6 +1382,17 @@
 					(unit 1)
 				)
 			)
+			(project "sht4x"
+				(path "/998105c4-0cd7-4428-94fd-d74904b933b1"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
 		)
 	)
 )
